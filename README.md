@@ -4,6 +4,7 @@ Simulasi 3D greenhouse melon: siram terjadwal, filter air, tandon otomatis, dan 
 
 - `index.html`: tampilan
 - `tools.js`: data dan model 3D tiap alat
+- `prices.js`: daftar belanja dan kisaran harga
 - `app.js`: simulasi, jadwal siram, dan greenhouse 3D
 
 Semua angka masih simulasi dan belum tersambung ke alat asli. Tidak perlu proses build, cukup dijalankan dari server statis:
