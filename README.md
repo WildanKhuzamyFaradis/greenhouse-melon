@@ -10,3 +10,4 @@ Simulasi 3D greenhouse melon: siram terjadwal, filter air, tandon otomatis, dan 
 Semua angka masih simulasi dan belum tersambung ke alat asli. Tidak perlu proses build, cukup dijalankan dari server statis:
 
     npx serve .
+- `rakit.html`, `rakit.js`: simulator pasang lepas barang sesuai RAB yang sudah fix
